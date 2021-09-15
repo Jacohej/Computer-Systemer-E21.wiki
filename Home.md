@@ -8,6 +8,7 @@ Compress sizes<br>
 Centrer krydser<br>
 Output alle billeder<br>
 Dynamisk threshold <br>
+Otsu's Method https://en.wikipedia.org/wiki/Otsu%27s_method <br>
 Memory analysis implementation <br>
 <br>
 Lav Latex dokument <br>
